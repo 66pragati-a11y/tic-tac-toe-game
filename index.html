@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Tic Tac Toe</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+    <div class="mainContainer">
+        <header class="navbar">
+            <div class="logo">
+                <h2>Pragati's Tic Tac Toe</h2>
+            </div>
+            <div class="menu">
+                <button class="active">Play</button>
+                <button>About</button>
+                <button>How to Play</button>
+            </div>
+        </header>
+        <div class="gameContainer">
+            <!-- container -->
+            <div class="gameBoard">  
+                <div class="line"></div>
+                <div class="box"><span class="boxtext"></span></div>
+                <div class="box"><span class="boxtext"></span></div>
+                <div class="box"><span class="boxtext"></span></div>
+                <div class="box"><span class="boxtext"></span></div>
+                <div class="box"><span class="boxtext"></span></div>
+                <div class="box"><span class="boxtext"></span></div>
+                <div class="box"><span class="boxtext"></span></div>
+                <div class="box"><span class="boxtext"></span></div>
+                <div class="box"><span class="boxtext"></span></div>
+            </div>
+            <div class="gameInfo">
+                <div class="card">
+                    <h3>Current Turn</h3>
+                    <span class="info">Player X</span>
+                </div>
+                <div class="card">
+                    <h3>Game Status</h3>
+                    <span class="status">Game in Progress</span>
+                </div>
+                <div class="card">
+                    <h3>Scoreboard</h3>
+                    <div class="scoreboard"> 
+                        <div>
+                            <h4>X</h4>
+                            <p id="scoreX">0</p>
+                        </div>  
+                        <div>
+                            <h4>O</h4>
+                            <p id="scoreO">0</p>
+                        </div>
+                        <div>
+                            <h4>Draw</h4>
+                            <p id="drawScore">0</p>
+                        </div>
+                    </div>
+                </div>
+                <button id="newGame">New Game</button>
+                <button id="reset">Reset Game</button>
+            </div>               
+        </div>
+        <div id="aboutModal" class="modal">
+            <div class="modal-content">
+            <span id="closeAbout" class="close">&times;</span>
+            <h2>About Game</h2>
+            <p>Developed by <strong>Pragati Tiwari</strong></p>
+            <p>Technology Used:</p>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+            </div>
+        </div>
+        <div id="howModal" class="modal">
+            <div class="modal-content">
+                <span id="closeHow" class="close">&times;</span>
+                <h2>How to Play</h2>
+                <ol style="text-align:left; margin-top:15px;">
+                    <li>Player X starts the game.</li>
+                    <li>Players take turns placing X and O.</li>
+                    <li>Match three symbols in a row, column, or diagonal to win.</li>
+                    <li>If all boxes are filled and no one wins, the match is a Draw.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+        <script src="script.js"></script>
+    </body>
+</html>
+
